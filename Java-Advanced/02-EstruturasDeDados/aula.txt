@@ -7,3 +7,19 @@ Critérios
  - Memória;
 
 Iterable -> Collection -> Set, List, Queue
+
+Set
+ - Não possui ordenação;
+ - Não permite duplicação;
+
+List
+ - Permite duplicação;
+ - Possui ordenação;
+
+Queue
+ - Operações FIFO - First in, First out
+
+
+Map
+ - Não estendem Collection;
+ - Chave-valor;
